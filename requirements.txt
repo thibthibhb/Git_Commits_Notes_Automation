@@ -1,0 +1,44 @@
+# Core Dependencies
+pydantic==2.8.2              # Type-safe data models with validation
+pydantic-settings==2.4.0     # Settings management from env vars
+python-dotenv==1.0.1         # Load environment variables from .env
+
+# LLM Integration
+openai==1.35.13              # OpenAI API client (GPT-4, GPT-3.5)
+anthropic==0.31.1            # Anthropic Claude API client
+tiktoken==0.7.0              # Token counting for OpenAI models
+
+# GitHub Integration
+PyGithub==2.3.0              # GitHub API v3 wrapper
+requests==2.32.3             # HTTP client for API calls
+
+# CLI & User Interface
+click==8.1.7                 # Command-line interface framework
+rich==13.7.1                 # Rich terminal formatting and progress bars
+questionary==2.0.1           # Interactive command-line prompts
+
+# Configuration & Data
+pyyaml==6.0.1                # YAML parsing for configuration
+toml==0.10.2                 # TOML support for pyproject.toml
+
+# Publishing & Documentation
+mkdocs==1.6.0                # Static site generator
+mkdocs-material==9.5.28      # Material theme for MkDocs
+markdown==3.6                # Markdown parsing and rendering
+
+# Testing
+pytest==8.2.2                # Testing framework
+pytest-asyncio==0.23.7       # Async test support
+pytest-cov==5.0.0            # Code coverage reporting
+pytest-mock==3.14.0          # Mock support for pytest
+
+# Code Quality
+black==24.4.2                # Code formatting
+ruff==0.5.0                  # Fast Python linter
+mypy==1.10.1                 # Static type checking
+
+# Utilities
+aiohttp==3.9.5               # Async HTTP client
+tenacity==8.4.2              # Retry logic with exponential backoff
+structlog==24.2.0            # Structured logging
+python-dateutil==2.9.0       # Date/time utilities
